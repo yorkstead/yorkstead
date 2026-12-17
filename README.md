@@ -1,72 +1,44 @@
 # Yorkstead Systems
 
-**Operational systems. Custom software. Practical automation.**
+**Fix the work before selling the software.**
 
-[Website](https://yorkstead.com) · [Projects](https://github.com/yorkstead?tab=repositories)
+[Website](https://www.yorkstead.com) · [Contact](https://www.yorkstead.com/#contact)
 
-Yorkstead Systems develops focused operational software, integrations, and automation for small and midsize businesses.
+Yorkstead Systems is a Colorado-based software company building focused operational systems for small and midsize businesses. We find the work that still depends on paper, spreadsheets, texts or memory, and build the smallest complete system that solves it.
 
-We help businesses eliminate disconnected workflows, reduce manual work, and build reliable systems around how their operations actually function.
+## Industry products
 
-**Operations first. Software where it adds value.**
+Our primary focus is building software for specific operational gaps that existing systems leave behind.
 
-## What We Do
+| Product | What it solves |
+| --- | --- |
+| Estate Closeout | Estate sale reconciliation, closeout and reporting |
+| TicketWrap | Field work documentation, customer sign-off and billing handoffs |
+| Yard Pass | Rental yard equipment check-in, check-out and condition documentation |
+| Rework Flow | Cross-dock rework documentation and billing evidence (in development) |
 
-- **Operational Systems** — Custom applications supporting real business workflows.
-- **Software Integration** — Connecting existing tools, databases, and services.
-- **Workflow Automation** — Reducing repetitive work and improving consistency.
-- **Business Process Improvement** — Understanding operational bottlenecks before implementing technology.
-- **Custom Development** — Building maintainable, client-owned software when off-the-shelf tools aren't enough.
+[Explore products and book a walkthrough](https://www.yorkstead.com/#products)
 
-## Selected Work
+## Custom systems
 
-### 🍕 SIC Pizza — Restaurant Operating System
+When an existing product does not fit, we study the workflow, identify the bottleneck and recommend the smallest practical fix. That might be an integration, an automation or a purpose-built application.
 
-A real-time restaurant platform demonstrating coordinated guest ordering, service requests, kitchen operations, and payments.
+Clients own their client-specific code. Yorkstead retains its reusable components and grants perpetual use of those components within the client application, subject to agreed terms.
 
-[Explore the project](https://github.com/yorkstead/sic-pizza)
+## Ownership by design
 
-### 🚚 FreightFlow — Logistics Control Tower
+Our product model is built around one-time perpetual software licensing, customer-owned business data and optional managed hosting rather than mandatory recurring software subscriptions.
 
-An operational intelligence layer designed to help freight teams identify exceptions, prioritize work, coordinate responses, and track resolution.
+We design for maintainability, portable deployment and operational independence. Specific source delivery, migration and continuity capabilities are subject to product readiness and applicable agreements.
 
-[Explore the project](https://github.com/yorkstead/freight-flow)
+## Engineering
 
-### 🛍️ JWLD Store — E-commerce Operations
+We use specification-driven development, documented architecture, reviewable pull requests and automated validation. We favor straightforward systems over unnecessary complexity.
 
-A full-stack commerce implementation featuring product management, inventory reservations, payment processing, and order fulfillment.
+Our core technologies include TypeScript, Next.js, React, Tailwind CSS, Bun, Node.js, PostgreSQL, Docker, GitHub and Vercel.
 
-[Explore the project](https://github.com/yorkstead/jeweled-store)
+## Work with Yorkstead
 
-## How We Build
+Founded by Brandon York, Yorkstead brings hands-on operations and manufacturing experience to software development. Our goal is fewer manual handoffs, cleaner records and less time spent working around software.
 
-Our development process emphasizes:
-
-1. Understanding the existing business workflow.
-2. Defining requirements and measurable outcomes.
-3. Designing maintainable system architecture.
-4. Integrating existing tools before adding unnecessary complexity.
-5. Implementing through documented specifications and reviewable changes.
-6. Validating, deploying, and supporting operational systems.
-
-### Technology
-
-**Frontend:** TypeScript, Next.js, React, Tailwind CSS
-
-**Backend:** Node.js, Bun, PostgreSQL, Neon
-
-**Infrastructure:** Docker, Vercel, GitHub
-
-**Engineering:** Specification-driven development, automated validation, CI/CD, and AI-assisted implementation
-
-## Our Philosophy
-
-Technology should simplify operations, not create another layer of complexity.
-
-We prioritize ownership, maintainability, security, practical automation, and long-term business value.
-
-## Work With Yorkstead
-
-If your business depends on spreadsheets, manual coordination, disconnected applications, or workflows that don't scale, we'd be interested in understanding the problem.
-
-**[Visit yorkstead.com](https://yorkstead.com)**
+**[Visit yorkstead.com](https://www.yorkstead.com)**
